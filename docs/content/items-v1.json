@@ -1,0 +1,156 @@
+[
+  {
+    "id": "weapon_pencil_dagger",
+    "name": "Adaga do Deadline",
+    "slot": "weapon",
+    "rarity": "common",
+    "price": 40,
+    "xpBonusPercent": 0,
+    "iconAsset": "items/weapon_pencil_dagger",
+    "layerAsset": "layers/weapon_pencil_dagger",
+    "status": "conceito"
+  },
+  {
+    "id": "weapon_keyboard_blade",
+    "name": "Lâmina do Teclado",
+    "slot": "weapon",
+    "rarity": "uncommon",
+    "price": 120,
+    "xpBonusPercent": 0.01,
+    "iconAsset": "items/weapon_keyboard_blade",
+    "layerAsset": "layers/weapon_keyboard_blade",
+    "status": "conceito"
+  },
+  {
+    "id": "weapon_deep_staff",
+    "name": "Cajado do Deep Work",
+    "slot": "weapon",
+    "rarity": "rare",
+    "price": 280,
+    "xpBonusPercent": 0.02,
+    "iconAsset": "items/weapon_deep_staff",
+    "layerAsset": "layers/weapon_deep_staff",
+    "status": "conceito"
+  },
+  {
+    "id": "weapon_rubber_duck_mace",
+    "name": "Clava do Pato de Borracha",
+    "slot": "weapon",
+    "rarity": "epic",
+    "price": 520,
+    "xpBonusPercent": 0.03,
+    "iconAsset": "items/weapon_rubber_duck_mace",
+    "layerAsset": "layers/weapon_rubber_duck_mace",
+    "status": "conceito"
+  },
+  {
+    "id": "shield_anti_slack",
+    "name": "Escudo Anti-Slack",
+    "slot": "shield",
+    "rarity": "common",
+    "price": 45,
+    "xpBonusPercent": 0,
+    "iconAsset": "items/shield_anti_slack",
+    "layerAsset": "layers/shield_anti_slack",
+    "status": "conceito"
+  },
+  {
+    "id": "shield_focus_buckler",
+    "name": "Broquel do Foco",
+    "slot": "shield",
+    "rarity": "uncommon",
+    "price": 130,
+    "xpBonusPercent": 0.01,
+    "iconAsset": "items/shield_focus_buckler",
+    "layerAsset": "layers/shield_focus_buckler",
+    "status": "conceito"
+  },
+  {
+    "id": "shield_pr_blocker",
+    "name": "Muralha do Code Review",
+    "slot": "shield",
+    "rarity": "rare",
+    "price": 300,
+    "xpBonusPercent": 0.02,
+    "iconAsset": "items/shield_pr_blocker",
+    "layerAsset": "layers/shield_pr_blocker",
+    "status": "conceito"
+  },
+  {
+    "id": "cape_hoodie_apprentice",
+    "name": "Capuz do Aprendiz",
+    "slot": "cape",
+    "rarity": "common",
+    "price": 50,
+    "xpBonusPercent": 0,
+    "iconAsset": "items/cape_hoodie_apprentice",
+    "layerAsset": "layers/cape_hoodie_apprentice",
+    "status": "conceito"
+  },
+  {
+    "id": "cape_streak_cloak",
+    "name": "Capa do Streak",
+    "slot": "cape",
+    "rarity": "uncommon",
+    "price": 150,
+    "xpBonusPercent": 0.01,
+    "iconAsset": "items/cape_streak_cloak",
+    "layerAsset": "layers/cape_streak_cloak",
+    "status": "conceito"
+  },
+  {
+    "id": "cape_night_owl",
+    "name": "Manto da Coruja Noturna",
+    "slot": "cape",
+    "rarity": "rare",
+    "price": 320,
+    "xpBonusPercent": 0.02,
+    "iconAsset": "items/cape_night_owl",
+    "layerAsset": "layers/cape_night_owl",
+    "status": "conceito"
+  },
+  {
+    "id": "cape_guild_regalia",
+    "name": "Manto da Guilda",
+    "slot": "cape",
+    "rarity": "epic",
+    "price": 560,
+    "xpBonusPercent": 0.03,
+    "iconAsset": "items/cape_guild_regalia",
+    "layerAsset": "layers/cape_guild_regalia",
+    "status": "conceito"
+  },
+  {
+    "id": "acc_coffee_charm",
+    "name": "Amuleto do Café",
+    "slot": "accessory",
+    "rarity": "common",
+    "price": 35,
+    "xpBonusPercent": 0,
+    "iconAsset": "items/acc_coffee_charm",
+    "layerAsset": "layers/acc_coffee_charm",
+    "status": "conceito"
+  },
+  {
+    "id": "acc_four_tomato_ring",
+    "name": "Anel das 4 Pomodoros",
+    "slot": "accessory",
+    "rarity": "uncommon",
+    "price": 140,
+    "xpBonusPercent": 0.01,
+    "iconAsset": "items/acc_four_tomato_ring",
+    "layerAsset": "layers/acc_four_tomato_ring",
+    "status": "conceito"
+  },
+  {
+    "id": "acc_flow_state_lens",
+    "name": "Lentes do Flow",
+    "slot": "accessory",
+    "rarity": "rare",
+    "price": 310,
+    "xpBonusPercent": 0.02,
+    "iconAsset": "items/acc_flow_state_lens",
+    "layerAsset": "layers/acc_flow_state_lens",
+    "status": "conceito"
+  }
+]
