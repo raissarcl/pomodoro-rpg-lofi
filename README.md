@@ -1,6 +1,6 @@
 # Guilda do Foco
 
-App Android pessoal: timer Pomodoro + progressão RPG leve. Sem multiplayer, sem combate jogável — o foco nunca vira mini-game.
+App Android: timer Pomodoro + progressão RPG leve. Sem multiplayer, sem combate jogável — o foco nunca vira mini-game.
 
 Cada sessão de trabalho é uma expedição da **Guilda do Foco**: inimigo revelado ao iniciar, idle durante o timer, vitória ou fuga no fim, loot coletado por toque.
 
@@ -99,7 +99,3 @@ src/
   notifications/
   animations/
 ```
-
-## Fora de escopo (MVP)
-
-iOS, multiplayer/ranking, conta/nuvem, anúncios, IAP, combate por turnos, crafting, gacha pago.
